@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Agri Market | Single Page App</title>
+    <!-- Fonts: Outfit (Headings) and Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" data-target="home">
+                <i class="ph-fill ph-plant"></i>
+                Smart Agri Market
+            </a>
+            <nav class="nav-links">
+                <a href="#" class="nav-link active" data-target="home">Home</a>
+                <a href="#" class="nav-link" data-target="features">Features</a>
+                <a href="#" class="nav-link" data-target="marketplace">Marketplace</a>
+                <a href="#" class="nav-link" data-target="dashboard">Dashboard</a>
+                <a href="#" class="nav-link" data-target="all-bookings">Bookings</a>
+                <a href="#" class="nav-link" data-target="smart">Smart Features</a>
+                <a href="#" class="nav-link" data-target="contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#" class="btn-text nav-link" data-target="auth">Login</a>
+                <a href="#" class="btn-primary btn-small nav-link" data-target="auth">Register</a>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="app-content">
+
+        <!-- ================= HOME PAGE ================= -->
+        <section id="view-home" class="page-section active">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-overlay"></div>
+                <div class="container hero-content">
+                    <span class="badge">Connecting Farmers Directly to Buyers</span>
+                    <h1>Smart Farming.<br>Direct Selling.<br>Better Profits.</h1>
+                    <p>Connecting farmers and buyers without middlemen using technology</p>
+                    <div class="hero-buttons">
+                        <button class="btn-primary" onclick="navigateTo('marketplace')">Explore Marketplace</button>
+                        <button class="btn-secondary" onclick="navigateTo('auth')">Register as Farmer</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Functions -->
+            <section class="main-functions section">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Our Main Functions</h2>
+                        <p>Everything you need for a modern agricultural marketplace.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-upload-simple"></i></div>
+                            <h3>Farmer Uploads</h3>
+                            <p>Farmer can upload crops with price and quantity easily.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-magnifying-glass"></i></div>
+                            <h3>Buyer Search</h3>
+                            <p>Buyer can search and purchase crops directly.</p>
+                        </div>
+                        <div class="feature-card" onclick="navigateTo('live-prices')" style="cursor: pointer; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='none'">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-trend-up"></i></div>
+                            <h3>Live Updates</h3>
+                            <p>Live market price updates. Click to view dashboard.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-cloud-sun"></i></div>
+                            <h3>Smart Suggestions</h3>
+                            <p>Weather-based crop suggestions.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-truck"></i></div>
+                            <h3>Order Tracking</h3>
+                            <p>Order tracking system.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-credit-card"></i></div>
+                            <h3>Secure Payments</h3>
+                            <p>Secure online payments.</p>
+                        </div>
+                        <div class="feature-card" onclick="navigateTo('tractor-rental')" style="cursor: pointer; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='none'">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-calendar-check"></i></div>
+                            <h3>Tractor Rentals</h3>
+                            <p>Rent high-quality tractors for your farming needs. Click to book.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- How It Works Section -->
+            <section class="how-it-works section bg-light">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>How It Works</h2>
+                        <p>A simple, transparent process for both farmers and buyers.</p>
+                    </div>
+                    <div class="steps-grid">
+                        <div class="step-card">
+                            <div class="step-number">01</div>
+                            <div class="step-icon"><i class="ph-duotone ph-plant"></i></div>
+                            <h3>Farmer adds crop</h3>
+                            <p>Farmers list their fresh crops, setting details and fair prices.</p>
+                        </div>
+                        <div class="step-arrow"><i class="ph ph-caret-double-right"></i></div>
+                        <div class="step-card">
+                            <div class="step-number">02</div>
+                            <div class="step-icon"><i class="ph-duotone ph-shopping-cart"></i></div>
+                            <h3>Buyer places order</h3>
+                            <p>Buyers browse verified listings and place secure orders.</p>
+                        </div>
+                        <div class="step-arrow"><i class="ph ph-caret-double-right"></i></div>
+                        <div class="step-card">
+                            <div class="step-number">03</div>
+                            <div class="step-icon"><i class="ph-duotone ph-truck"></i></div>
+                            <h3>Delivery and payment</h3>
+                            <p>Secure payments and direct delivery from farm to door.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Marketplace Preview -->
+            <section class="marketplace-preview section">
+                <div class="container">
+                    <div class="section-title" style="display: flex; justify-content: space-between; align-items: flex-end; text-align: left; flex-wrap: wrap; gap: 16px;">
+                        <div>
+                            <h2>Marketplace Preview</h2>
+                            <p>Fresh crops added recently by our farmers.</p>
+                        </div>
+                        <button class="btn-outline" onclick="navigateTo('marketplace')">View All</button>
+                    </div>
+                    <div class="market-grid">
+                        <div class="crop-card">
+                            <div class="crop-img">
+                                <img src="assets/tomatoes.png" alt="Tomatoes" onerror="this.src='https://placehold.co/400x300/143D32/FFFFFF?text=Tomatoes'">
+                                <span class="crop-badge">Organic</span>
+                            </div>
+                            <div class="crop-info">
+                                <h3>Farm Fresh Tomatoes</h3>
+                                <div class="crop-price-row">
+                                    <span class="price">$3.50 <span>/ kg</span></span>
+                                    <button class="btn-buy" onclick="alert('Please register to buy.')"><i class="ph-bold ph-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="crop-card">
+                            <div class="crop-img">
+                                <img src="assets/wheat.png" alt="Wheat" onerror="this.src='https://placehold.co/400x300/143D32/FFFFFF?text=Wheat'">
+                                <span class="crop-badge">Premium</span>
+                            </div>
+                            <div class="crop-info">
+                                <h3>Golden Wheat</h3>
+                                <div class="crop-price-row">
+                                    <span class="price">$1.20 <span>/ kg</span></span>
+                                    <button class="btn-buy" onclick="alert('Please register to buy.')"><i class="ph-bold ph-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="crop-card">
+                            <div class="crop-img">
+                                <img src="assets/potatoes.png" alt="Potatoes" onerror="this.src='https://placehold.co/400x300/143D32/FFFFFF?text=Potatoes'">
+                                <span class="crop-badge">Fresh</span>
+                            </div>
+                            <div class="crop-info">
+                                <h3>Organic Potatoes</h3>
+                                <div class="crop-price-row">
+                                    <span class="price">$2.10 <span>/ kg</span></span>
+                                    <button class="btn-buy" onclick="alert('Please register to buy.')"><i class="ph-bold ph-shopping-cart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="statistics section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <i class="ph-fill ph-users"></i>
+                            <h3>500+</h3>
+                            <p>Farmers</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph-fill ph-shopping-bag"></i>
+                            <h3>1000+</h3>
+                            <p>Orders</p>
+                        </div>
+                        <div class="stat-item">
+                            <i class="ph-fill ph-check-circle"></i>
+                            <h3>100%</h3>
+                            <p>Fair Pricing</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="faq section bg-light">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Frequently Asked Questions</h2>
+                        <p>Got questions? We've got answers.</p>
+                    </div>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <button class="faq-btn" onclick="toggleFaq(this)">How do farmers get paid? <i class="ph-bold ph-caret-down"></i></button>
+                            <div class="faq-content">
+                                <p>Farmers receive payments directly to their registered bank accounts within 24 hours of successful delivery. We ensure secure online transactions for everyone.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-btn" onclick="toggleFaq(this)">Is there a fee for using the platform? <i class="ph-bold ph-caret-down"></i></button>
+                            <div class="faq-content">
+                                <p>The platform is completely free for farmers. Buyers pay a small convenience fee on their orders to support our transparent technology layer.</p>
+                            </div>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-btn" onclick="toggleFaq(this)">How do you ensure crop quality? <i class="ph-bold ph-caret-down"></i></button>
+                            <div class="faq-content">
+                                <p>We maintain an active community rating and review system. Farmers with consistently high ratings are highlighted and marked as verified reliable sellers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= FEATURES PAGE ================= -->
+        <section id="view-features" class="page-section">
+            <section class="features section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Why Choose AgriConnect?</h2>
+                        <p>We provide the best tools to make trading agricultural produce seamless and profitable.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-handshake"></i></div>
+                            <h3>Direct Selling</h3>
+                            <p>Eliminate middlemen and get the best value with direct farmer-to-buyer sales.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-cloud-sun"></i></div>
+                            <h3>Weather Insights</h3>
+                            <p>Real-time weather data to optimize farming activities and secure crops.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-trend-up"></i></div>
+                            <h3>Price Prediction</h3>
+                            <p>AI-driven price trends to ensure farmers price their crops competitively.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon-wrapper"><i class="ph-duotone ph-plant"></i></div>
+                            <h3>Crop Recommendation</h3>
+                            <p>Smart suggestions on what to plant based on your region and soil data.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= MARKETPLACE PAGE ================= -->
+        <section id="view-marketplace" class="page-section">
+            <section class="marketplace section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Marketplace</h2>
+                        <p>Discover fresh produce directly from farmers.</p>
+                    </div>
+                    <!-- Marketplace Tabs -->
+                    <div class="marketplace-tabs" style="display: flex; gap: 16px; margin-bottom: 24px; justify-content: center;">
+                        <button class="btn-primary" id="tab-produce" onclick="switchMarketTab('produce')" style="padding: 10px 20px;">Produce</button>
+                        <button class="btn-secondary" id="tab-equipment" onclick="switchMarketTab('equipment')" style="padding: 10px 20px;">Equipment</button>
+                    </div>
+
+                    <!-- Search & Filters -->
+                    <div class="marketplace-controls" id="market-controls-produce">
+                        <div class="search-box">
+                            <i class="ph ph-magnifying-glass"></i>
+                            <input type="text" placeholder="Search for crops...">
+                        </div>
+                        <div class="filter-box">
+                            <select id="filter-location" onchange="renderMarketplace()">
+                                <option value="">All Locations</option>
+                                <option value="North Region">North Region</option>
+                                <option value="South Region">South Region</option>
+                                <option value="East Region">East Region</option>
+                                <option value="West Region">West Region</option>
+                            </select>
+                            <select id="filter-category" onchange="renderMarketplace()">
+                                <option value="">All Categories</option>
+                                <option value="Vegetables">Vegetables</option>
+                                <option value="Grains">Grains</option>
+                                <option value="Fruits">Fruits</option>
+                            </select>
+                            <select id="sort-price" onchange="renderMarketplace()">
+                                <option value="">Sort By</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="newest">Newest First</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="marketplace-controls" id="market-controls-equipment" style="display: none;">
+                        <div class="search-box">
+                            <i class="ph ph-magnifying-glass"></i>
+                            <input type="text" placeholder="Search for equipment...">
+                        </div>
+                        <div class="filter-box">
+                            <select id="filter-equipment-type" onchange="renderEquipmentMarketplace()">
+                                <option value="">All Types</option>
+                                <option value="Tractor">Tractor</option>
+                                <option value="Harvester">Harvester</option>
+                                <option value="Tools">Tools</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Marketplace Grid -->
+                    <div class="market-grid" id="market-grid">
+                        <!-- Items rendered by JS -->
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= PRODUCT DETAILS PAGE ================= -->
+        <section id="view-product-details" class="page-section">
+            <section class="section" style="padding-top: 120px;">
+                <div class="container" id="product-details-container">
+                    <!-- Fetched dynamically via JS -->
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= DASHBOARD PAGE ================= -->
+        <section id="view-dashboard" class="page-section">
+            <section class="dashboard section" style="padding-top: 120px; background-color: var(--clr-bg-light);">
+                <div class="container">
+                    <div class="dashboard-header">
+                        <h2>Dashboard</h2>
+                        <div class="role-switcher">
+                            <button class="role-btn active" data-role="farmer">Farmer View</button>
+                            <button class="role-btn" data-role="buyer">Buyer View</button>
+                            <button class="role-btn" data-role="admin">Admin View</button>
+                        </div>
+                    </div>
+
+                    <!-- Farmer View -->
+                    <div class="dashboard-view active" id="dash-farmer">
+                        <div class="dash-grid-2">
+                            <div class="dash-card">
+                                <h3>Add Product</h3>
+                                <form class="dash-form">
+                                    <input type="text" placeholder="Crop Name" required>
+                                    <input type="number" placeholder="Price per Kg ($)" required>
+                                    <input type="number" placeholder="Available Quantity (Kg)" required>
+                                    <button type="button" class="btn-primary">Add Listing</button>
+                                </form>
+                            </div>
+                            <div class="dash-card">
+                                <h3>My Listings</h3>
+                                <ul class="list-group">
+                                    <li><span>Farm Fresh Tomatoes</span> <span>100kg left</span></li>
+                                    <li><span>Organic Potatoes</span> <span>50kg left</span></li>
+                                    <li><span>Golden Wheat</span> <span>500kg left</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="dash-card mt-4">
+                            <h3>Active Orders & Notifications</h3>
+                            <ul id="dashboard-notifications" class="tracking-list" style="margin-bottom: 16px;">
+                                <!-- Dynamic Notifications -->
+                            </ul>
+                            <table class="dash-table">
+                                <thead><tr><th>Order ID</th><th>Product</th><th>Quantity</th><th>Status</th></tr></thead>
+                                <tbody id="dashboard-orders">
+                                    <!-- Dynamic Orders -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Buyer View -->
+                    <div class="dashboard-view" id="dash-buyer">
+                        <div class="dash-grid-2">
+                            <div class="dash-card">
+                                <h3>My Cart</h3>
+                                <ul class="cart-list">
+                                    <li>
+                                        <div class="cart-item-info">
+                                            <strong>Tomatoes</strong><br><small>20kg x $3.50</small>
+                                        </div>
+                                        <span>$70.00</span>
+                                    </li>
+                                    <li class="cart-total"><strong>Total:</strong> <strong>$70.00</strong></li>
+                                </ul>
+                                <button class="btn-primary w-100" style="margin-top: 16px;">Checkout</button>
+                            </div>
+                            <div class="dash-card">
+                                <h3>Delivery Address</h3>
+                                <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+                                    <div style="width: 60px; height: 60px; background: var(--clr-bg-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; color: var(--clr-text-muted);">
+                                        <i class="ph-fill ph-map-pin"></i>
+                                    </div>
+                                    <div>
+                                        <strong style="font-size: 1.1rem;">Home</strong>
+                                        <p style="color: var(--clr-text-muted); font-size: 0.9rem;">Default Address</p>
+                                    </div>
+                                </div>
+                                <p style="font-size: 0.95rem; color: var(--clr-text-dark); margin-bottom: 8px;">John Doe</p>
+                                <p style="font-size: 0.95rem; color: var(--clr-text-dark); margin-bottom: 8px;">123 Green Avenue, Agri Valley, NY 10001</p>
+                                <p style="font-size: 0.95rem; color: var(--clr-text-dark);"><i class="ph-fill ph-phone" style="color: var(--clr-light-green);"></i> +1 (800) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div class="dash-card mt-4">
+                            <h3 style="margin-bottom: 24px;">Order History & Tracking</h3>
+                            <div class="order-cards-container">
+                                <!-- Order Card 1 (Pending/Shipped) -->
+                                <div class="order-card">
+                                    <div class="order-card-header">
+                                        <div class="order-id">
+                                            <i class="ph-bold ph-receipt"></i> Order #ORD-995
+                                        </div>
+                                        <div class="order-date">Placed on Oct 20, 2026</div>
+                                    </div>
+                                    
+                                    <div class="order-card-body">
+                                        <div class="order-product-info">
+                                            <img src="assets/tomatoes.png" alt="Tomatoes" onerror="this.src='https://placehold.co/100x100/143D32/FFFFFF?text=Crop'">
+                                            <div class="product-details">
+                                                <h4>Farm Fresh Tomatoes</h4>
+                                                <p>Qty: 20 kg</p>
+                                                <p class="order-price">$70.00</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="order-status-details">
+                                            <div class="status-item">
+                                                <i class="ph-fill ph-truck" style="color: #f59e0b; background: rgba(245, 158, 11, 0.1);"></i>
+                                                <div>
+                                                    <span class="status-label">Delivery Status</span>
+                                                    <span class="status-value pending">Shipped</span>
+                                                </div>
+                                            </div>
+                                            <div class="status-item">
+                                                <i class="ph-fill ph-credit-card" style="color: var(--clr-light-green); background: rgba(126, 217, 87, 0.1);"></i>
+                                                <div>
+                                                    <span class="status-label">Payment</span>
+                                                    <span class="status-value success">Paid</span>
+                                                </div>
+                                            </div>
+                                            <div class="status-item">
+                                                <i class="ph-fill ph-user" style="color: var(--clr-dark-green); background: rgba(20, 61, 50, 0.1);"></i>
+                                                <div>
+                                                    <span class="status-label">Seller Details</span>
+                                                    <span class="status-value">Green Valley Farm</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="order-card-footer">
+                                        <button class="btn-outline btn-small"><i class="ph-bold ph-file-text"></i> Invoice</button>
+                                        <button class="btn-primary btn-small"><i class="ph-bold ph-crosshair"></i> Track Order</button>
+                                    </div>
+                                </div>
+
+                                <!-- Order Card 2 (Delivered) -->
+                                <div class="order-card">
+                                    <div class="order-card-header">
+                                        <div class="order-id">
+                                            <i class="ph-bold ph-receipt"></i> Order #ORD-991
+                                        </div>
+                                        <div class="order-date">Placed on Oct 10, 2026</div>
+                                    </div>
+                                    
+                                    <div class="order-card-body">
+                                        <div class="order-product-info">
+                                            <img src="assets/wheat.png" alt="Wheat" onerror="this.src='https://placehold.co/100x100/143D32/FFFFFF?text=Crop'">
+                                            <div class="product-details">
+                                                <h4>Golden Wheat</h4>
+                                                <p>Qty: 100 kg</p>
+                                                <p class="order-price">$120.00</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="order-status-details">
+                                            <div class="status-item">
+                                                <i class="ph-fill ph-check-circle" style="color: var(--clr-light-green); background: rgba(126, 217, 87, 0.1);"></i>
+                                                <div>
+                                                    <span class="status-label">Delivery Status</span>
+                                                    <span class="status-value success">Delivered</span>
+                                                </div>
+                                            </div>
+                                            <div class="status-item">
+                                                <i class="ph-fill ph-credit-card" style="color: var(--clr-light-green); background: rgba(126, 217, 87, 0.1);"></i>
+                                                <div>
+                                                    <span class="status-label">Payment</span>
+                                                    <span class="status-value success">Paid</span>
+                                                </div>
+                                            </div>
+                                            <div class="status-item">
+                                                <i class="ph-fill ph-user" style="color: var(--clr-dark-green); background: rgba(20, 61, 50, 0.1);"></i>
+                                                <div>
+                                                    <span class="status-label">Seller Details</span>
+                                                    <span class="status-value">Sunrise Acres</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="order-card-footer">
+                                        <button class="btn-outline btn-small"><i class="ph-bold ph-file-text"></i> Invoice</button>
+                                        <button class="btn-secondary btn-small" style="background: var(--clr-bg-light); border: 1px solid var(--clr-border);"><i class="ph-bold ph-star"></i> Rate Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- NEW BOOKING SECTION -->
+                        <div class="dash-card mt-4">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; flex-wrap: wrap; gap: 12px;">
+                                <h3 style="margin-bottom: 0;">My Service Bookings</h3>
+                                <button class="btn-outline btn-small" onclick="navigateTo('all-bookings')">View All Bookings</button>
+                            </div>
+                            <div class="booking-cards-container">
+                                <!-- Booking Card 1 -->
+                                <div class="booking-card">
+                                    <div class="booking-card-header">
+                                        <div class="booking-date-badge">
+                                            <i class="ph-bold ph-calendar-blank"></i> Oct 25, 2026
+                                        </div>
+                                        <div class="booking-status confirmed">
+                                            <i class="ph-fill ph-check-circle"></i> Confirmed
+                                        </div>
+                                    </div>
+                                    <div class="booking-card-body">
+                                        <div class="booking-service-info">
+                                            <img src="assets/tractor_img.png" alt="Tractor" onerror="this.src='https://placehold.co/100x100/143D32/FFFFFF?text=Service'">
+                                            <div>
+                                                <h4>John Deere 5050D Tractor</h4>
+                                                <span class="service-type"><i class="ph-fill ph-tag"></i> Equipment Rental</span>
+                                                <p class="booking-price">$50.00 <span style="font-size: 0.9rem; color: var(--clr-text-muted); font-weight: normal;">/ day</span></p>
+                                            </div>
+                                        </div>
+                                        <div class="booking-details-grid">
+                                            <div class="booking-detail-item">
+                                                <i class="ph-fill ph-clock"></i>
+                                                <div>
+                                                    <p>Time Slot</p>
+                                                    <p>08:00 AM - 05:00 PM</p>
+                                                </div>
+                                            </div>
+                                            <div class="booking-detail-item">
+                                                <i class="ph-fill ph-user"></i>
+                                                <div>
+                                                    <p>Owner / Farmer</p>
+                                                    <p>Ramesh Farmer</p>
+                                                </div>
+                                            </div>
+                                            <div class="booking-detail-item">
+                                                <i class="ph-fill ph-phone"></i>
+                                                <div>
+                                                    <p>Contact Info</p>
+                                                    <p>+1 952-725-2421</p>
+                                                </div>
+                                            </div>
+                                            <div class="booking-detail-item">
+                                                <i class="ph-fill ph-map-pin"></i>
+                                                <div>
+                                                    <p>Service Location</p>
+                                                    <p>North Region Farm</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="booking-card-footer">
+                                        <a href="#" onclick="event.preventDefault(); navigateTo('booking-details');" style="color: var(--clr-dark-green); font-weight: 600; text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 6px;"><i class="ph-bold ph-eye"></i> View Details</a>
+                                        <button class="btn-primary btn-small" onclick="navigateTo('digital-booking')"><i class="ph-bold ph-calendar-plus"></i> Re-book</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Admin View -->
+                    <div class="dashboard-view" id="dash-admin">
+                        <div class="dash-metrics">
+                            <div class="metric"><div class="value">150</div><div class="label">Total Users</div></div>
+                            <div class="metric"><div class="value">320</div><div class="label">Active Products</div></div>
+                            <div class="metric"><div class="value">$12.5K</div><div class="label">Sales Value</div></div>
+                        </div>
+                        <div class="dash-card mt-4">
+                            <h3>Manage Users</h3>
+                            <table class="dash-table">
+                                <thead><tr><th>Name</th><th>Role</th><th>Status</th><th>Action</th></tr></thead>
+                                <tbody>
+                                    <tr><td>John Doe</td><td>Farmer</td><td>Active</td><td><button class="btn-outline btn-small">Ban</button></td></tr>
+                                    <tr><td>Jane Smith</td><td>Buyer</td><td>Active</td><td><button class="btn-outline btn-small">Ban</button></td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= SMART FEATURES PAGE ================= -->
+        <section id="view-smart" class="page-section">
+            <section class="smart-features section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Smart Agriculture Tools</h2>
+                        <p>Leverage technology for better yields and profits.</p>
+                    </div>
+                    <div class="smart-grid">
+                        
+                        <!-- Local Weather Note -->
+                        <div class="smart-card widget-weather">
+                            <div class="smart-header">
+                                <i class="ph-fill ph-cloud-sun"></i> <h3>Weather-Based Suggestion</h3>
+                            </div>
+                            <div class="weather-content">
+                                <select id="weather-season-input" onchange="getWeatherSuggestion()" style="padding: 8px; width: 100%; border-radius: 8px; border: 1px solid var(--clr-border); margin-bottom: 16px;">
+                                    <option value="">Select Season</option>
+                                    <option value="Rainy">Rainy</option>
+                                    <option value="Summer">Summer</option>
+                                    <option value="Winter">Winter</option>
+                                </select>
+                                <div id="weather-suggestion-output" style="font-weight: 600; padding: 12px; background: var(--clr-bg-light); border-radius: 8px;">
+                                    Awaiting input...
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Price Trends -->
+                        <div class="smart-card widget-trends">
+                            <div class="smart-header">
+                                <i class="ph-fill ph-chart-line-up"></i> <h3>Price Trends (Tomatoes)</h3>
+                            </div>
+                            <div class="trend-chart-dummy">
+                                <div class="bar" style="height: 40%"><span>Jul</span></div>
+                                <div class="bar" style="height: 60%"><span>Aug</span></div>
+                                <div class="bar" style="height: 50%"><span>Sep</span></div>
+                                <div class="bar" style="height: 80%"><span>Oct</span></div>
+                                <div class="bar" style="height: 95%"><span>Nov</span></div>
+                            </div>
+                        </div>
+
+                        <!-- Crop Recommendation -->
+                        <div class="smart-card widget-recommend">
+                            <div class="smart-header">
+                                <i class="ph-fill ph-plant"></i> <h3>Crop Recommendation</h3>
+                            </div>
+                            <form class="recommend-form" id="crop-recommendation-form">
+                                <select id="rec-soil" required>
+                                    <option value="">Select Soil Type</option>
+                                    <option value="Black">Black</option>
+                                    <option value="Red">Red</option>
+                                    <option value="Sandy">Sandy</option>
+                                </select>
+                                <select id="rec-season" required>
+                                    <option value="">Select Season</option>
+                                    <option value="Kharif">Kharif</option>
+                                    <option value="Rabi">Rabi</option>
+                                    <option value="Summer">Summer</option>
+                                </select>
+                                <select id="rec-water" required>
+                                    <option value="">Select Water Availability</option>
+                                    <option value="High">High</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="Low">Low</option>
+                                </select>
+                                <button type="button" class="btn-primary w-100 mt-2" onclick="calculateCropRecommendation()">Get Recommendation</button>
+                            </form>
+                            <div class="result-box" id="crop-result" style="display:none; margin-top: 16px; padding: 12px; background: rgba(126,217,87,0.2); border-radius: 8px;">
+                                <!-- Rendered dynamically -->
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= CONTACT PAGE ================= -->
+        <section id="view-contact" class="page-section">
+            <section class="contact section" style="padding-top: 120px;">
+                <div class="container">
+                    <div class="section-title">
+                        <h2>Contact Us</h2>
+                        <p>Have questions? We're here to help.</p>
+                    </div>
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <h3>Get In Touch</h3>
+                            <p>Reach out to our support team for platform assistance, partnership inquiries, or general questions.</p>
+                            <div class="info-item">
+                                <i class="ph-fill ph-envelope"></i>
+                                <span>support@smartagrimarket.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="ph-fill ph-phone"></i>
+                                <span><a href="tel:9527252421" style="color: var(--clr-text-dark); text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--clr-light-green)'" onmouseout="this.style.color='var(--clr-text-dark)'">9527252421</a></span>
+                            </div>
+                            <div class="info-item">
+                                <i class="ph-fill ph-map-pin"></i>
+                                <span>123 Green Avenue, Agri Valley, NY</span>
+                            </div>
+                        </div>
+                        <div class="contact-form-card">
+                            <form class="contact-form" onsubmit="event.preventDefault(); sendToWhatsApp();">
+                                <input type="text" id="wa-name" placeholder="Full Name" required>
+                                <input type="tel" id="wa-phone" placeholder="Phone Number" required>
+                                <textarea id="wa-message" placeholder="Your Message" rows="5" required></textarea>
+                                <button type="submit" class="btn-primary w-100" style="background-color: #25D366; color: white; border: none;"><i class="ph-bold ph-whatsapp-logo" style="font-size: 1.2rem;"></i> Send via WhatsApp</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= AUTH PAGE ================= -->
+        <section id="view-auth" class="page-section">
+            <section class="auth section" style="padding-top: 120px; background: url('assets/hero.png') center/cover; min-height: 100vh; position: relative;">
+                <div style="position: absolute; inset: 0; background: rgba(20, 61, 50, 0.8);"></div>
+                <div class="container relative z-index-2">
+                    <div class="auth-box">
+                        <div class="auth-tabs">
+                            <button class="auth-btn active" data-tab="login">Login</button>
+                            <button class="auth-btn" data-tab="register">Register</button>
+                        </div>
+                        <div class="auth-form-container active" id="auth-login">
+                            <h2>Welcome Back</h2>
+                            <form>
+                                <input type="email" placeholder="Email Address" required>
+                                <input type="password" placeholder="Password" required>
+                                <button type="submit" class="btn-primary w-100">Login</button>
+                            </form>
+                        </div>
+                        <div class="auth-form-container" id="auth-register">
+                            <h2>Create Account</h2>
+                            <form>
+                                <input type="text" placeholder="Full Name" required>
+                                <input type="email" placeholder="Email Address" required>
+                                <select required>
+                                    <option value="">Select Role</option>
+                                    <option value="farmer">Farmer</option>
+                                    <option value="buyer">Buyer</option>
+                                </select>
+                                <input type="password" placeholder="Password" required>
+                                <button type="submit" class="btn-primary w-100">Register</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ================= BOOKING DETAILS PAGE ================= -->
+        <section id="view-booking-details" class="page-section">
+            <div class="container" style="padding-top: 120px; padding-bottom: 60px;">
+                <button onclick="navigateTo('all-bookings')" class="btn-outline btn-small" style="margin-bottom: 24px;"><i class="ph-bold ph-arrow-left"></i> Back to Bookings</button>
+                <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 32px; border: 1px solid var(--clr-border);">
+                    <h2 style="color: var(--clr-dark-green); margin-bottom: 24px;">Booking Details</h2>
+                    <p style="color: var(--clr-text-muted);">Details for booking made on Oct 25, 2026. This page acts as the dedicated detailed view for your bookings.</p>
+                    <div style="margin-top: 24px; padding: 24px; background: var(--clr-bg-light); border-radius: var(--radius-md);">
+                        <h3 style="margin-bottom: 16px;">John Deere 5050D Tractor</h3>
+                        <p style="margin-bottom: 8px;"><strong>Status:</strong> <span style="color: #10b981; font-weight: 600;">Confirmed</span></p>
+                        <p style="margin-bottom: 8px;"><strong>Price:</strong> $50.00 / day</p>
+                        <p style="margin-bottom: 8px;"><strong>Time Slot:</strong> 08:00 AM - 05:00 PM</p>
+                        <p style="margin-bottom: 8px;"><strong>Location:</strong> North Region Farm</p>
+                        <p style="margin-bottom: 8px;"><strong>Owner Contact:</strong> +1 952-725-2421</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DIGITAL BOOKING PAGE ================= -->
+        <section id="view-digital-booking" class="page-section">
+            <div class="container" style="padding-top: 120px; padding-bottom: 60px; max-width: 900px;">
+                <button onclick="navigateTo('marketplace')" class="btn-outline btn-small" style="margin-bottom: 24px;"><i class="ph-bold ph-arrow-left"></i> Back</button>
+                
+                <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; border: 1px solid var(--clr-border);">
+                    <div style="background: var(--clr-dark-green); color: white; padding: 24px 32px;">
+                        <h2 style="font-size: 1.8rem; margin-bottom: 8px; color: white;">Complete Your Booking</h2>
+                        <p style="opacity: 0.9;">Please review the details and fill in your information to confirm the booking.</p>
+                    </div>
+                    
+                    <div style="padding: 32px; display: flex; flex-direction: column; gap: 32px;">
+                        <!-- Service Overview -->
+                        <div style="display: flex; gap: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--clr-border); flex-wrap: wrap;">
+                            <img src="assets/tractor_img.png" alt="Service" onerror="this.src='https://placehold.co/200x150/143D32/FFFFFF?text=Service'" style="width: 150px; height: 110px; border-radius: var(--radius-md); object-fit: cover; box-shadow: var(--shadow-sm);">
+                            <div style="flex: 1; min-width: 250px;">
+                                <h3 style="font-size: 1.4rem; color: var(--clr-dark-green); margin-bottom: 8px;">John Deere 5050D Tractor</h3>
+                                <p style="color: var(--clr-text-muted); margin-bottom: 12px;"><i class="ph-fill ph-tag"></i> Equipment Rental</p>
+                                <div style="display: flex; justify-content: space-between; align-items: center; background: var(--clr-bg-light); padding: 12px 16px; border-radius: var(--radius-sm);">
+                                    <span style="font-weight: 600;">Booking Status:</span>
+                                    <span style="color: #f59e0b; background: rgba(245, 158, 11, 0.1); padding: 4px 12px; border-radius: 20px; font-weight: 600; font-size: 0.9rem;">New Request</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Booking Form -->
+                        <form onsubmit="event.preventDefault(); alert('Booking Confirmed Successfully!'); navigateTo('dashboard');" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+                            
+                            <div style="grid-column: 1 / -1; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px;">
+                                <div>
+                                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);"><i class="ph-fill ph-user" style="color: var(--clr-light-green);"></i> Full Name</label>
+                                    <input type="text" placeholder="John Doe" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                                </div>
+                                <div>
+                                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);"><i class="ph-fill ph-phone" style="color: var(--clr-light-green);"></i> Mobile Number</label>
+                                    <input type="tel" placeholder="+1 234 567 8900" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                                </div>
+                                <div>
+                                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);"><i class="ph-fill ph-envelope" style="color: var(--clr-light-green);"></i> Email Address</label>
+                                    <input type="email" placeholder="john@example.com" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                                </div>
+                            </div>
+
+                            <div style="grid-column: 1 / -1; height: 1px; background: var(--clr-border); margin: 8px 0;"></div>
+
+                            <div>
+                                <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);"><i class="ph-fill ph-calendar-blank" style="color: var(--clr-light-green);"></i> Booking Date</label>
+                                <input type="date" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                            </div>
+                            <div>
+                                <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);"><i class="ph-fill ph-clock" style="color: var(--clr-light-green);"></i> Time Slot</label>
+                                <select required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none; background: white;">
+                                    <option value="">Select Time Slot</option>
+                                    <option value="morning">08:00 AM - 12:00 PM</option>
+                                    <option value="afternoon">12:00 PM - 04:00 PM</option>
+                                    <option value="fullday">Full Day (08:00 AM - 05:00 PM)</option>
+                                </select>
+                            </div>
+
+                            <div style="grid-column: 1 / -1;">
+                                <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);"><i class="ph-fill ph-map-pin" style="color: var(--clr-light-green);"></i> Service / Delivery Address</label>
+                                <textarea rows="3" placeholder="Enter your full farm or delivery address..." required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none; resize: vertical;"></textarea>
+                            </div>
+
+                            <div style="grid-column: 1 / -1; margin-bottom: 8px;">
+                                <label style="display: block; font-weight: 600; margin-bottom: 12px; color: var(--clr-text-dark);"><i class="ph-fill ph-credit-card" style="color: var(--clr-light-green);"></i> Payment Method</label>
+                                <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                                    <label style="flex: 1; border: 1px solid var(--clr-border); padding: 16px; border-radius: var(--radius-sm); display: flex; align-items: center; gap: 12px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="card" required>
+                                        <i class="ph-fill ph-credit-card" style="font-size: 1.5rem; color: var(--clr-dark-green);"></i>
+                                        <span>Credit/Debit Card</span>
+                                    </label>
+                                    <label style="flex: 1; border: 1px solid var(--clr-border); padding: 16px; border-radius: var(--radius-sm); display: flex; align-items: center; gap: 12px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="upi">
+                                        <i class="ph-fill ph-device-mobile" style="font-size: 1.5rem; color: var(--clr-dark-green);"></i>
+                                        <span>UPI / Mobile Wallet</span>
+                                    </label>
+                                    <label style="flex: 1; border: 1px solid var(--clr-border); padding: 16px; border-radius: var(--radius-sm); display: flex; align-items: center; gap: 12px; cursor: pointer;">
+                                        <input type="radio" name="payment" value="cash">
+                                        <i class="ph-fill ph-money" style="font-size: 1.5rem; color: var(--clr-dark-green);"></i>
+                                        <span>Pay on Delivery</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div style="grid-column: 1 / -1; display: flex; justify-content: flex-end; gap: 16px; margin-top: 16px; border-top: 1px solid var(--clr-border); padding-top: 24px;">
+                                <button type="button" class="btn-outline" onclick="navigateTo('marketplace')">Cancel</button>
+                                <button type="submit" class="btn-primary" style="padding: 16px 32px; font-size: 1.1rem;"><i class="ph-bold ph-check-circle"></i> Confirm Booking</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= TRACTOR RENTAL PAGE ================= -->
+        <section id="view-tractor-rental" class="page-section">
+            <div class="container" style="padding-top: 120px; padding-bottom: 60px; max-width: 1000px;">
+                <button onclick="navigateTo('home')" class="btn-outline btn-small" style="margin-bottom: 24px;"><i class="ph-bold ph-arrow-left"></i> Back to Home</button>
+                
+                <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; display: flex; flex-wrap: wrap;">
+                    
+                    <!-- Left: Details & Image -->
+                    <div style="flex: 1; min-width: 300px; background: var(--clr-bg-light); padding: 32px; border-right: 1px solid var(--clr-border);">
+                        <span style="background: var(--clr-light-green); color: var(--clr-dark-green); padding: 6px 12px; border-radius: 20px; font-weight: 600; font-size: 0.85rem; display: inline-block; margin-bottom: 16px;">Available Today</span>
+                        <h2 style="font-size: 2rem; color: var(--clr-dark-green); margin-bottom: 8px;">Mahindra 575 DI XP Plus</h2>
+                        <p style="color: var(--clr-text-muted); margin-bottom: 24px;"><i class="ph-fill ph-tag"></i> Heavy Duty Tractor</p>
+                        
+                        <img src="assets/tractor_img.png" alt="Tractor" onerror="this.src='https://placehold.co/400x300/143D32/FFFFFF?text=Tractor'" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-sm); margin-bottom: 24px; object-fit: cover; height: 220px;">
+                        
+                        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--clr-border);">
+                            <span style="font-size: 2.2rem; font-weight: 700; color: var(--clr-dark-green);">$45.00 <span style="font-size: 1rem; color: var(--clr-text-muted); font-weight: normal;">/ day</span></span>
+                        </div>
+                        
+                        <h4 style="font-size: 1.1rem; color: var(--clr-dark-green); margin-bottom: 12px;">Owner Details</h4>
+                        <div style="display: flex; align-items: center; gap: 12px; background: white; padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--clr-border);">
+                            <div style="width: 40px; height: 40px; background: #e0e7ff; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                <i class="ph-fill ph-user" style="color: #4f46e5; font-size: 1.2rem;"></i>
+                            </div>
+                            <div>
+                                <p style="font-weight: 600; color: var(--clr-text-dark); margin-bottom: 2px;">Ramesh Kumar</p>
+                                <p style="font-size: 0.85rem; color: var(--clr-text-muted);"><i class="ph-fill ph-map-pin"></i> North Valley Farm</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Booking Form -->
+                    <div style="flex: 1.2; min-width: 320px; padding: 40px;">
+                        <h3 style="font-size: 1.5rem; color: var(--clr-dark-green); margin-bottom: 8px;">Book this Tractor</h3>
+                        <p style="color: var(--clr-text-muted); margin-bottom: 32px;">Fill in your details to request a rental booking.</p>
+                        
+                        <form onsubmit="event.preventDefault(); alert('Tractor Booking Confirmed!'); navigateTo('dashboard');" style="display: flex; flex-direction: column; gap: 20px;">
+                            
+                            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                                <div>
+                                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);">Full Name</label>
+                                    <input type="text" placeholder="Your Name" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                                </div>
+                                <div>
+                                    <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);">Mobile Number</label>
+                                    <input type="tel" placeholder="Your Phone" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);">Rental Start Date</label>
+                                <input type="date" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                            </div>
+                            
+                            <div>
+                                <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);">Number of Days</label>
+                                <input type="number" min="1" value="1" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none;">
+                            </div>
+
+                            <div>
+                                <label style="display: block; font-weight: 600; margin-bottom: 8px; color: var(--clr-text-dark);">Delivery Address</label>
+                                <textarea rows="3" placeholder="Where should we deliver the tractor?" required style="width: 100%; padding: 12px 16px; border: 1px solid var(--clr-border); border-radius: var(--radius-sm); outline: none; resize: vertical;"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-primary" style="margin-top: 12px; padding: 16px; font-size: 1.1rem; width: 100%;"><i class="ph-bold ph-calendar-check"></i> Book Now</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= LIVE MARKET PRICES PAGE ================= -->
+        <section id="view-live-prices" class="page-section">
+            <div class="container" style="padding-top: 120px; padding-bottom: 60px;">
+                <div style="text-align: center; margin-bottom: 48px;">
+                    <h2 style="font-size: 2.5rem; color: var(--clr-dark-green); margin-bottom: 16px;"><i class="ph-bold ph-trend-up" style="color: var(--clr-light-green);"></i> Live Market Prices</h2>
+                    <p style="color: var(--clr-text-muted); font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Real-time updates on crop rates across local markets to help you make informed selling and buying decisions.</p>
+                </div>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px;">
+                    <!-- Price Card 1 -->
+                    <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 24px; border: 1px solid var(--clr-border); display: flex; flex-direction: column; gap: 16px; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='none'">
+                        <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: #fef3c7; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">🌾</div>
+                                <div>
+                                    <h3 style="font-size: 1.2rem; color: var(--clr-dark-green); margin-bottom: 4px;">Premium Wheat</h3>
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted);"><i class="ph-fill ph-map-pin"></i> Central Mandi, NY</p>
+                                </div>
+                            </div>
+                            <div style="background: rgba(16, 185, 129, 0.1); color: #10b981; padding: 4px 12px; border-radius: 20px; font-weight: 600; font-size: 0.9rem; display: flex; align-items: center; gap: 4px;">
+                                <i class="ph-bold ph-trend-up"></i> +2.4%
+                            </div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 16px; border-top: 1px solid var(--clr-border);">
+                            <div>
+                                <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-bottom: 4px;">Today's Rate (per quintal)</p>
+                                <p style="font-size: 2rem; font-weight: 700; color: var(--clr-text-dark); line-height: 1;">$45.00</p>
+                            </div>
+                            <div style="text-align: right;">
+                                <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 4px;">Previous Rate</p>
+                                <p style="font-size: 1.1rem; color: var(--clr-text-muted); text-decoration: line-through;">$43.90</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Card 2 -->
+                    <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 24px; border: 1px solid var(--clr-border); display: flex; flex-direction: column; gap: 16px; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='none'">
+                        <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: #fee2e2; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">🍅</div>
+                                <div>
+                                    <h3 style="font-size: 1.2rem; color: var(--clr-dark-green); margin-bottom: 4px;">Fresh Tomatoes</h3>
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted);"><i class="ph-fill ph-map-pin"></i> South Region Market</p>
+                                </div>
+                            </div>
+                            <div style="background: rgba(239, 68, 68, 0.1); color: #ef4444; padding: 4px 12px; border-radius: 20px; font-weight: 600; font-size: 0.9rem; display: flex; align-items: center; gap: 4px;">
+                                <i class="ph-bold ph-trend-down"></i> -1.2%
+                            </div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 16px; border-top: 1px solid var(--clr-border);">
+                            <div>
+                                <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-bottom: 4px;">Today's Rate (per box)</p>
+                                <p style="font-size: 2rem; font-weight: 700; color: var(--clr-text-dark); line-height: 1;">$18.50</p>
+                            </div>
+                            <div style="text-align: right;">
+                                <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 4px;">Previous Rate</p>
+                                <p style="font-size: 1.1rem; color: var(--clr-text-muted); text-decoration: line-through;">$18.75</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Card 3 -->
+                    <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 24px; border: 1px solid var(--clr-border); display: flex; flex-direction: column; gap: 16px; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='none'">
+                        <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: #e0e7ff; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">🍚</div>
+                                <div>
+                                    <h3 style="font-size: 1.2rem; color: var(--clr-dark-green); margin-bottom: 4px;">Basmati Rice</h3>
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted);"><i class="ph-fill ph-map-pin"></i> East Valley Traders</p>
+                                </div>
+                            </div>
+                            <div style="background: rgba(16, 185, 129, 0.1); color: #10b981; padding: 4px 12px; border-radius: 20px; font-weight: 600; font-size: 0.9rem; display: flex; align-items: center; gap: 4px;">
+                                <i class="ph-bold ph-trend-up"></i> +5.8%
+                            </div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 16px; border-top: 1px solid var(--clr-border);">
+                            <div>
+                                <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-bottom: 4px;">Today's Rate (per quintal)</p>
+                                <p style="font-size: 2rem; font-weight: 700; color: var(--clr-text-dark); line-height: 1;">$82.00</p>
+                            </div>
+                            <div style="text-align: right;">
+                                <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 4px;">Previous Rate</p>
+                                <p style="font-size: 1.1rem; color: var(--clr-text-muted); text-decoration: line-through;">$77.50</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Price Card 4 -->
+                    <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 24px; border: 1px solid var(--clr-border); display: flex; flex-direction: column; gap: 16px; transition: transform 0.2s;" onmouseover="this.style.transform='translateY(-4px)'" onmouseout="this.style.transform='none'">
+                        <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                            <div style="display: flex; align-items: center; gap: 12px;">
+                                <div style="width: 50px; height: 50px; border-radius: 50%; background: #dcfce7; display: flex; align-items: center; justify-content: center; font-size: 1.5rem;">🥔</div>
+                                <div>
+                                    <h3 style="font-size: 1.2rem; color: var(--clr-dark-green); margin-bottom: 4px;">Organic Potatoes</h3>
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted);"><i class="ph-fill ph-map-pin"></i> City Central Hub</p>
+                                </div>
+                            </div>
+                            <div style="background: #f3f4f6; color: #6b7280; padding: 4px 12px; border-radius: 20px; font-weight: 600; font-size: 0.9rem; display: flex; align-items: center; gap: 4px;">
+                                <i class="ph-bold ph-minus"></i> 0.0%
+                            </div>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: flex-end; padding-top: 16px; border-top: 1px solid var(--clr-border);">
+                            <div>
+                                <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-bottom: 4px;">Today's Rate (per bag)</p>
+                                <p style="font-size: 2rem; font-weight: 700; color: var(--clr-text-dark); line-height: 1;">$12.00</p>
+                            </div>
+                            <div style="text-align: right;">
+                                <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 4px;">Previous Rate</p>
+                                <p style="font-size: 1.1rem; color: var(--clr-text-muted);">---</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 48px;">
+                    <p style="color: var(--clr-text-muted); font-size: 0.9rem; margin-bottom: 16px;"><i class="ph-fill ph-clock"></i> Last updated: Just now</p>
+                    <button class="btn-primary" onclick="alert('Fetching latest prices...')"><i class="ph-bold ph-arrows-clockwise"></i> Refresh Prices</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ALL BOOKINGS PAGE ================= -->
+        <section id="view-all-bookings" class="page-section">
+            <div class="container" style="padding-top: 120px; padding-bottom: 60px;">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; flex-wrap: wrap; gap: 16px;">
+                    <h2 style="color: var(--clr-dark-green); font-size: 2.2rem;">All Bookings</h2>
+                    <button onclick="navigateTo('dashboard')" class="btn-outline btn-small"><i class="ph-bold ph-arrow-left"></i> Back to Dashboard</button>
+                </div>
+                
+                <div class="booking-cards-container" style="display: grid; grid-template-columns: 1fr; gap: 24px;">
+                    
+                    <!-- Booking 1: Confirmed -->
+                    <div class="booking-card" style="margin-bottom: 0;">
+                        <div class="booking-card-header">
+                            <div class="booking-date-badge"><i class="ph-bold ph-calendar-blank"></i> Oct 25, 2026</div>
+                            <div class="booking-status confirmed"><i class="ph-fill ph-check-circle"></i> Confirmed</div>
+                        </div>
+                        <div class="booking-card-body">
+                            <div class="booking-service-info">
+                                <img src="assets/tractor_img.png" alt="Tractor" onerror="this.src='https://placehold.co/100x100/143D32/FFFFFF?text=Service'">
+                                <div>
+                                    <h4>John Deere 5050D Tractor</h4>
+                                    <span class="service-type"><i class="ph-fill ph-tag"></i> Equipment Rental</span>
+                                    <p class="booking-price">$50.00 <span style="font-size: 0.9rem; color: var(--clr-text-muted); font-weight: normal;">/ day</span></p>
+                                </div>
+                            </div>
+                            <div class="booking-details-grid">
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-clock"></i><div><p>Time Slot</p><p>08:00 AM - 05:00 PM</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-user"></i><div><p>Owner / Farmer</p><p>Ramesh Farmer</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-phone"></i><div><p>Contact Info</p><p>+1 952-725-2421</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-map-pin"></i><div><p>Location</p><p>North Region Farm</p></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="booking-card-footer">
+                            <a href="#" onclick="event.preventDefault(); navigateTo('booking-details');" style="color: var(--clr-dark-green); font-weight: 600; text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 6px;"><i class="ph-bold ph-eye"></i> View Details</a>
+                            <button class="btn-primary btn-small" onclick="navigateTo('digital-booking')"><i class="ph-bold ph-calendar-plus"></i> Re-book</button>
+                        </div>
+                    </div>
+
+                    <!-- Booking 2: Pending -->
+                    <div class="booking-card" style="margin-bottom: 0;">
+                        <div class="booking-card-header">
+                            <div class="booking-date-badge"><i class="ph-bold ph-calendar-blank"></i> Nov 02, 2026</div>
+                            <div class="booking-status pending"><i class="ph-fill ph-clock-countdown"></i> Pending</div>
+                        </div>
+                        <div class="booking-card-body">
+                            <div class="booking-service-info">
+                                <img src="assets/rotavator_img.png" alt="Rotavator" onerror="this.src='https://placehold.co/100x100/143D32/FFFFFF?text=Service'">
+                                <div>
+                                    <h4>Heavy Duty Rotavator</h4>
+                                    <span class="service-type"><i class="ph-fill ph-tag"></i> Tools</span>
+                                    <p class="booking-price">$15.00 <span style="font-size: 0.9rem; color: var(--clr-text-muted); font-weight: normal;">/ day</span></p>
+                                </div>
+                            </div>
+                            <div class="booking-details-grid">
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-clock"></i><div><p>Time Slot</p><p>08:00 AM - 12:00 PM</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-user"></i><div><p>Owner / Farmer</p><p>Suresh Patil</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-phone"></i><div><p>Contact Info</p><p>+1 952-725-2421</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-map-pin"></i><div><p>Location</p><p>West Region Farm</p></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="booking-card-footer">
+                            <a href="#" onclick="event.preventDefault(); navigateTo('booking-details');" style="color: var(--clr-dark-green); font-weight: 600; text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 6px;"><i class="ph-bold ph-eye"></i> View Details</a>
+                            <button class="btn-outline btn-small" onclick="alert('Booking Cancelled')"><i class="ph-bold ph-x"></i> Cancel</button>
+                        </div>
+                    </div>
+
+                    <!-- Booking 3: Completed -->
+                    <div class="booking-card" style="margin-bottom: 0;">
+                        <div class="booking-card-header">
+                            <div class="booking-date-badge"><i class="ph-bold ph-calendar-blank"></i> Sep 15, 2026</div>
+                            <div class="booking-status completed"><i class="ph-fill ph-check-square"></i> Completed</div>
+                        </div>
+                        <div class="booking-card-body">
+                            <div class="booking-service-info">
+                                <img src="assets/harvester_img.png" alt="Harvester" onerror="this.src='https://placehold.co/100x100/143D32/FFFFFF?text=Service'">
+                                <div>
+                                    <h4>Combine Harvester</h4>
+                                    <span class="service-type"><i class="ph-fill ph-tag"></i> Machinery</span>
+                                    <p class="booking-price">$150.00 <span style="font-size: 0.9rem; color: var(--clr-text-muted); font-weight: normal;">/ day</span></p>
+                                </div>
+                            </div>
+                            <div class="booking-details-grid">
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-clock"></i><div><p>Time Slot</p><p>Full Day</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-user"></i><div><p>Owner / Farmer</p><p>Agri Rentals LLC</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-phone"></i><div><p>Contact Info</p><p>+1 800-123-4567</p></div>
+                                </div>
+                                <div class="booking-detail-item">
+                                    <i class="ph-fill ph-map-pin"></i><div><p>Location</p><p>South Region Farm</p></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="booking-card-footer">
+                            <a href="#" onclick="event.preventDefault(); navigateTo('booking-details');" style="color: var(--clr-dark-green); font-weight: 600; text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: 6px;"><i class="ph-bold ph-eye"></i> View Details</a>
+                            <button class="btn-primary btn-small"><i class="ph-bold ph-star"></i> Rate Service</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- 1. About Section -->
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="ph-fill ph-plant"></i>
+                    Smart Agri Market
+                </a>
+                <p>Connecting farmers and buyers without middlemen using smart tech. Experience fair prices and direct delivery.</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Subscribe to newsletter" required>
+                    <button type="submit" class="btn-primary btn-small"><i class="ph-bold ph-paper-plane-right"></i></button>
+                </form>
+
+                <div class="social-icons" style="margin-top: 24px;">
+                    <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+
+            <!-- 2. Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#" onclick="navigateTo('home')">Home</a>
+                <a href="#" onclick="navigateTo('marketplace')">Marketplace</a>
+                <a href="#" onclick="navigateTo('features')">About Us</a>
+                <a href="#" onclick="navigateTo('contact')">Contact</a>
+                <a href="#" onclick="navigateTo('auth')">Login / Register</a>
+            </div>
+
+            <!-- 3. Contact Information -->
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <p><i class="ph-fill ph-map-pin"></i> 123 Green Avenue, Nashik, Maharashtra, India</p>
+                <p><i class="ph-fill ph-phone"></i> <a href="tel:9527252421" style="color: inherit; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--clr-light-green)'" onmouseout="this.style.color='inherit'">9527252421</a></p>
+                <p><i class="ph-fill ph-envelope"></i> support@smartagrimarket.com</p>
+            </div>
+
+            <!-- 4. Map Section -->
+            <div class="footer-map">
+                <h3 style="font-size: 1.2rem; margin-bottom: 24px; color: var(--clr-white);">Our Location</h3>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119981.38555294318!2d73.70014798152377!3d19.991105344485547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdcba17b8893901%3A0x6739f72765b263ab!2sNashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="180" 
+                        style="border:0; border-radius: 8px;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+                <p style="margin:0; color: rgba(255, 255, 255, 0.5);">&copy; 2026 Smart Agriculture Marketplace. All rights reserved.</p>
+                <div class="bottom-links">
+                    <a href="#" style="color: rgba(255, 255, 255, 0.5); text-decoration: none; margin-right: 12px; transition: color 0.3s;">Terms of Service</a>
+                    <span style="color: rgba(255, 255, 255, 0.3); margin-right: 12px;">|</span>
+                    <a href="#" style="color: rgba(255, 255, 255, 0.5); text-decoration: none; transition: color 0.3s;">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle Logic
+        function toggleFaq(btn) {
+            const item = btn.parentElement;
+            item.classList.toggle('active');
+        }
+
+        let activeMarketTab = 'produce';
+        function switchMarketTab(tab) {
+            activeMarketTab = tab;
+            if(tab === 'produce') {
+                document.getElementById('tab-produce').className = 'btn-primary';
+                document.getElementById('tab-equipment').className = 'btn-secondary';
+                document.getElementById('market-controls-produce').style.display = 'flex';
+                document.getElementById('market-controls-equipment').style.display = 'none';
+                renderMarketplace();
+            } else {
+                document.getElementById('tab-equipment').className = 'btn-primary';
+                document.getElementById('tab-produce').className = 'btn-secondary';
+                document.getElementById('market-controls-produce').style.display = 'none';
+                document.getElementById('market-controls-equipment').style.display = 'flex';
+                renderEquipmentMarketplace();
+            }
+        }
+
+        // SPA Logic Main Navigation
+        function navigateTo(targetId) {
+            // Hide all sections
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+            // Show target
+            const targetSection = document.getElementById('view-' + targetId);
+            if(targetSection) targetSection.classList.add('active');
+
+            // Update nav links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('active');
+                if(link.getAttribute('data-target') === targetId) {
+                    link.classList.add('active');
+                }
+            });
+
+            // Scroll to top
+            window.scrollTo(0, 0);
+            
+            // Render specific components if needed
+            if(targetId === 'marketplace') { 
+                if (activeMarketTab === 'produce') {
+                    renderMarketplace(); 
+                } else {
+                    renderEquipmentMarketplace();
+                }
+            }
+        }
+
+        // Attach event listeners to Nav Links
+        document.querySelectorAll('.nav-link, .logo').forEach(el => {
+            el.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = el.getAttribute('data-target');
+                if(target) navigateTo(target);
+            });
+        });
+
+        // Navbar Scrolled Effect
+        const navbar = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Dashboard Role Switcher
+        document.querySelectorAll('.role-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.role-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const role = btn.getAttribute('data-role');
+                document.querySelectorAll('.dashboard-view').forEach(view => view.classList.remove('active'));
+                document.getElementById('dash-' + role).classList.add('active');
+            });
+        });
+
+        // Auth Tabs Switcher
+        document.querySelectorAll('.auth-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.auth-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const tab = btn.getAttribute('data-tab');
+                document.querySelectorAll('.auth-form-container').forEach(view => view.classList.remove('active'));
+                document.getElementById('auth-' + tab).classList.add('active');
+            });
+        });
+
+        // ================= DUAL BACKEND & OFFLINE FALLBACK INTEGRATION =================
+        const API_URL = "http://localhost:8080/api";
+        let currentCrops = [];
+
+        // Offline Fallback Database
+        const fallbackCrops = [
+            { id: 1, type: "Tomatoes", category: "Vegetables", name: "Farm Fresh Tomatoes", farm: "Green Valley", location: "North Region", price: 3.50, previous_price: 3.20, quantity: 150, unit: "kg", badge: "Organic", img: "assets/tomatoes.png", desc: "Fresh organic tomatoes." },
+            { id: 7, type: "Tomatoes", category: "Vegetables", name: "Red Tomatoes", farm: "East Side", location: "East Region", price: 3.00, previous_price: 3.50, quantity: 8, unit: "kg", badge: "Fresh", img: "assets/tomatoes.png", desc: "Juicy red tomatoes on sale." },
+            { id: 2, type: "Wheat", category: "Grains", name: "Golden Wheat", farm: "Sunrise Acres", location: "South Region", price: 1.20, previous_price: 1.20, quantity: 800, unit: "kg", badge: "Premium", img: "assets/wheat.png", desc: "High-quality golden wheat." },
+            { id: 3, type: "Potatoes", category: "Vegetables", name: "Organic Potatoes", farm: "Heritage Roots", location: "West Region", price: 2.10, previous_price: 2.30, quantity: 5, unit: "kg", badge: "Organic", img: "assets/potatoes.png", desc: "Earthy and nutrient-rich." },
+            { id: 4, type: "Carrots", category: "Vegetables", name: "Fresh Carrots", farm: "Happy Soil", location: "North Region", price: 1.80, previous_price: 1.70, quantity: 120, unit: "kg", badge: "Fresh", img: "assets/carrots.png", desc: "Crunchy sweet carrots." },
+            { id: 5, type: "Apples", category: "Fruits", name: "Sweet Apples", farm: "Orchard Hills", location: "East Region", price: 4.50, previous_price: 4.50, quantity: 200, unit: "kg", badge: "Premium", img: "assets/apples.png", desc: "Crisp sweet apples." }
+        ];
+        let fallbackOrders = [];
+        let fallbackNotifs = [];
+
+        async function renderMarketplace() {
+            const locFilter = document.getElementById('filter-location').value;
+            const catFilter = document.getElementById('filter-category').value;
+            const sortFilter = document.getElementById('sort-price').value;
+            const grid = document.getElementById('market-grid');
+
+            let filtered = [];
+            try {
+                const res = await fetch(`${API_URL}/crops?location=${encodeURIComponent(locFilter)}`);
+                filtered = await res.json();
+            } catch (e) {
+                // Offline fallback logic
+                const minPrices = {};
+                fallbackCrops.forEach(c => { if (!minPrices[c.type] || c.price < minPrices[c.type]) minPrices[c.type] = c.price; });
+                filtered = fallbackCrops.filter(c => (locFilter === "" || c.location === locFilter)).map(c => {
+                    return {...c, isBestDeal: (c.price === minPrices[c.type]), isLowStock: c.quantity < 10,
+                        trendIcon: c.price > c.previous_price ? "📈 Price Increasing" : (c.price < c.previous_price ? "📉 Price Decreasing" : "➖ Stable Price"),
+                        trendColor: c.price > c.previous_price ? "red" : (c.price < c.previous_price ? "green" : "gray")
+                    };
+                });
+            }
+
+            if (catFilter !== "") filtered = filtered.filter(c => c.category === catFilter);
+            if (sortFilter === "price-low") filtered.sort((a,b) => a.price - b.price);
+            if (sortFilter === "price-high") filtered.sort((a,b) => b.price - a.price);
+
+            currentCrops = filtered; 
+
+            grid.innerHTML = filtered.map(crop => {
+                let bestDealBadge = crop.isBestDeal ? `<span style="background: gold; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; margin-top: 4px; display: inline-block;">🏆 Best Deal</span>` : "";
+                let stockAlert = crop.isLowStock ? `<span style="background: red; color: white; padding: 4px 8px; border-radius: 4px; font-weight: bold; font-size: 0.8rem; margin-top: 4px; display: inline-block;">⚠️ Low Stock</span>` : "";
+                return `
+                <div class="crop-card" style="cursor: pointer;" onclick="openProductDetails(${crop.id})">
+                    <div class="crop-img">
+                        <img src="${crop.img}" alt="${crop.name}" onerror="this.src='https://placehold.co/400x300?text=Produce'">
+                        <span class="crop-badge">${crop.badge}</span>
+                    </div>
+                    <div class="crop-info">
+                        <h3>${crop.name} <span style="font-size: 0.85rem; color: var(--clr-text-muted);">(${crop.location})</span></h3>
+                        <p class="farm-name"><i class="ph-fill ph-map-pin"></i> ${crop.farm}</p>
+                        <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-bottom: 4px;">Qty Available: <strong>${crop.quantity} ${crop.unit}</strong></p>
+                        <p style="font-size: 0.85rem; color: ${crop.trendColor}; font-weight: bold; margin-bottom: 8px;">${crop.trendIcon}</p>
+                        ${bestDealBadge} ${stockAlert}
+                        <div class="crop-price-row" style="margin-top: 12px;">
+                            <span class="price">$${crop.price.toFixed(2)} <span>/ ${crop.unit}</span></span>
+                            <button class="btn-buy" onclick="event.stopPropagation(); placeOrder(${crop.id})"><i class="ph-bold ph-shopping-cart"></i></button>
+                        </div>
+                    </div>
+                </div>`;
+            }).join('');
+            if (filtered.length === 0) grid.innerHTML = "<p>No crops found matching filters.</p>";
+        }
+
+        async function calculateCropRecommendation() {
+            const soil = document.getElementById('rec-soil').value;
+            const season = document.getElementById('rec-season').value;
+            const water = document.getElementById('rec-water').value;
+            const resultBox = document.getElementById('crop-result');
+
+            if(!soil || !season || !water) {
+                resultBox.style.display = "block"; resultBox.innerHTML = `<strong>Error:</strong> Please fill all fields.`; return;
+            }
+
+            try {
+                const res = await fetch(`${API_URL}/recommend?soil=${soil}&season=${season}&water=${water}`);
+                const data = await res.json();
+                resultBox.style.display = "block";
+                resultBox.innerHTML = `<strong>Recommended:</strong> ${data.recommendation} <br><small style="color:var(--clr-text-muted)">Logic Rule Applied: ${data.rule}</small>`;
+            } catch(e) {
+                let rec = "Corn, Sorghum", rule = "Offline Fallback";
+                if (soil === "Black" && season === "Kharif") { rec = "Cotton, Soybean"; rule = "(Black Soil + Kharif)"; }
+                else if (soil === "Sandy" && water === "Low") { rec = "Millet"; rule = "(Sandy + Low Water)"; }
+                else if (season === "Rabi") { rec = "Wheat, Gram"; rule = "(Rabi Season)"; }
+                resultBox.style.display = "block";
+                resultBox.innerHTML = `<strong>Recommended:</strong> ${rec} <br><small style="color:var(--clr-text-muted)">Logic Rule Applied: ${rule}</small><br><small style="color:red">[Offline Mode]</small>`;
+            }
+        }
+
+        async function getWeatherSuggestion() {
+            const season = document.getElementById('weather-season-input').value;
+            const output = document.getElementById('weather-suggestion-output');
+            if(!season) { output.innerHTML = "Awaiting input..."; return; }
+            try {
+                const res = await fetch(`${API_URL}/weather?season=${season}`);
+                const data = await res.json();
+                output.innerHTML = data.suggestion;
+            } catch(e) {
+                if (season === "Rainy") output.innerHTML = "<span style='color: blue;'>🌧️ Avoid irrigation. Natural moisture is sufficient. <small>[Offline]</small></span>";
+                else if (season === "Summer") output.innerHTML = "<span style='color: red;'>☀️ Increase watering to counter high evaporation. <small>[Offline]</small></span>";
+                else if (season === "Winter") output.innerHTML = "<span style='color: darkgreen;'>❄️ Moderate watering. Protect crops from frost. <small>[Offline]</small></span>";
+            }
+        }
+
+        async function placeOrder(id) {
+            try {
+                const res = await fetch(`${API_URL}/order?id=${id}`, { method: 'POST' });
+                const data = await res.json();
+                if(data.success) { alert(data.message); renderMarketplace(); renderDashboardData(); }
+                else { alert("Order failed. Item might be out of stock."); }
+            } catch(e) {
+                const crop = fallbackCrops.find(c => c.id === id);
+                if (crop && crop.quantity > 0) {
+                    crop.quantity -= 1;
+                    const orderId = '#ORD-' + Math.floor(1000 + Math.random() * 9000);
+                    fallbackOrders.push({id: orderId, product: crop.name, qty: '1kg', status: 'Pending'});
+                    fallbackNotifs.push(`Offline Order placed for ${crop.name} (${orderId})`);
+                    alert(`${crop.name} ordered offline!`);
+                    renderMarketplace(); renderDashboardData();
+                } else alert("Offline Order failed. Out of stock.");
+            }
+        }
+
+        async function renderDashboardData() {
+            let data = { notifications: [], orders: [] };
+            try {
+                const res = await fetch(`${API_URL}/dashboard`);
+                data = await res.json();
+            } catch(e) {
+                // Offline fallback logic
+                data.notifications = fallbackNotifs;
+                data.orders = fallbackOrders;
+            }
+            
+            const notifUI = document.getElementById('dashboard-notifications');
+            if(notifUI) {
+                notifUI.innerHTML = data.notifications.map(n => `<li><i class="ph-fill ph-bell" style="color:var(--clr-light-green)"></i> <div>${n}</div></li>`).join('');
+                if(data.notifications.length === 0) notifUI.innerHTML = "<li>No new notifications.</li>";
+            }
+            const ordersUI = document.getElementById('dashboard-orders');
+            if(ordersUI) {
+                ordersUI.innerHTML = data.orders.map(o => `<tr><td>${o.id}</td><td>${o.product}</td><td>${o.qty}</td><td><span class="status pending">${o.status}</span></td></tr>`).join('');
+                if(data.orders.length === 0) ordersUI.innerHTML = "<tr><td colspan='4'>No orders yet.</td></tr>";
+            }
+        }
+
+        function openProductDetails(id) {
+            const crop = currentCrops.find(c => c.id === id) || fallbackCrops.find(c => c.id === id); // Use fetched state or fallback
+            if(!crop) return;
+            const container = document.getElementById('product-details-container');
+            container.innerHTML = `
+                <style>
+                    .qty-input::-webkit-inner-spin-button, .qty-input::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+                    .qty-input { -moz-appearance: textfield; }
+                </style>
+                <div style="display: flex; gap: 40px; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); align-self: flex-start;">
+                        <img src="${crop.img}" alt="${crop.name}" onerror="this.src='https://placehold.co/600x400?text=Produce'" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                    </div>
+                    <div style="flex: 1.2; min-width: 320px; display: flex; flex-direction: column;">
+                        <button onclick="navigateTo('marketplace'); if(typeof switchMarketTab !== 'undefined') switchMarketTab('produce');" class="btn-outline btn-small" style="align-self: flex-start; margin-bottom: 24px;"><i class="ph-bold ph-arrow-left"></i> Back to Market</button>
+                        
+                        <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 32px; border: 1px solid var(--clr-border);">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; flex-wrap: wrap; gap: 12px;">
+                                <div>
+                                    <h2 style="font-size: 2.2rem; color: var(--clr-dark-green); margin-bottom: 8px; line-height: 1.2;">${crop.name}</h2>
+                                    <span class="crop-badge" style="position: static; display: inline-block; font-size: 0.9rem; background: var(--clr-light-green); color: var(--clr-dark-green); padding: 6px 12px; border-radius: var(--radius-md); font-weight: 600;">${crop.badge}</span>
+                                </div>
+                                <div style="text-align: right;">
+                                    <span style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 700; color: var(--clr-dark-green); line-height: 1;">$${crop.price.toFixed(2)}</span>
+                                    <span style="color: var(--clr-text-muted); display: block;">/ ${crop.unit}</span>
+                                </div>
+                            </div>
+                            
+                            <p style="font-size: 1.05rem; color: var(--clr-text-muted); line-height: 1.6; margin-bottom: 24px;">${crop.desc}</p>
+                            
+                            <div style="display: flex; align-items: center; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--clr-border); margin-bottom: 24px;">
+                                <div style="width: 50px; height: 50px; background: rgba(126, 217, 87, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                    <i class="ph-fill ph-user" style="font-size: 1.5rem; color: var(--clr-dark-green);"></i>
+                                </div>
+                                <div>
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 2px;">Seller / Farmer</p>
+                                    <p style="font-weight: 600; font-size: 1.1rem; color: var(--clr-text-dark);">${crop.farm}</p>
+                                </div>
+                                <div style="margin-left: auto; text-align: right;">
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 2px;">Location</p>
+                                    <p style="font-weight: 500; font-size: 0.95rem; color: var(--clr-text-dark);"><i class="ph-fill ph-map-pin" style="color: var(--clr-light-green);"></i> ${crop.location}</p>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-bottom: 32px;">
+                                <div style="display: flex; align-items: center; border: 1px solid var(--clr-border); border-radius: var(--radius-md); overflow: hidden; height: 50px;">
+                                    <button style="width: 40px; height: 100%; border: none; background: var(--clr-bg-light); cursor: pointer; font-size: 1.2rem; color: var(--clr-dark-green); transition: background 0.2s;" onmouseover="this.style.background='#e5e7eb'" onmouseout="this.style.background='var(--clr-bg-light)'" onclick="let input = this.nextElementSibling; if(input.value > 1) input.value--">-</button>
+                                    <input class="qty-input" type="number" value="1" min="1" max="${crop.quantity}" style="width: 60px; height: 100%; text-align: center; border: none; font-size: 1.1rem; font-family: var(--font-body); font-weight: 600; outline: none;">
+                                    <button style="width: 40px; height: 100%; border: none; background: var(--clr-bg-light); cursor: pointer; font-size: 1.2rem; color: var(--clr-dark-green); transition: background 0.2s;" onmouseover="this.style.background='#e5e7eb'" onmouseout="this.style.background='var(--clr-bg-light)'" onclick="let input = this.previousElementSibling; if(input.value < ${crop.quantity}) input.value++">+</button>
+                                </div>
+                                <p style="font-size: 0.9rem; color: var(--clr-text-muted); margin-right: auto;">Available: <strong style="color: var(--clr-text-dark);">${crop.quantity} ${crop.unit}</strong></p>
+                                <button class="btn-primary" onclick="alert('Added to cart!')" style="flex: 1; min-width: 200px; padding: 16px; font-size: 1.1rem;"><i class="ph-bold ph-shopping-cart"></i> Add to Cart</button>
+                            </div>
+                            
+                            <div style="background: var(--clr-bg-light); padding: 24px; border-radius: var(--radius-md); border: 1px dashed rgba(20, 61, 50, 0.2);">
+                                <h4 style="font-size: 1.05rem; color: var(--clr-dark-green); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;"><i class="ph-bold ph-chats"></i> Direct Communication</h4>
+                                <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                                    <a href="mailto:contact@smartagrimarket.com" class="btn-outline" style="flex: 1; text-align: center; justify-content: center; min-width: 150px; border-color: var(--clr-border); color: var(--clr-text-dark); background: white;"><i class="ph-bold ph-envelope-simple" style="color: #ea4335;"></i> Send Email</a>
+                                    <a href="tel:9527252421" class="btn-primary" style="flex: 1; text-align: center; justify-content: center; min-width: 150px; background: #25D366; color: white;"><i class="ph-bold ph-phone"></i> Call Now</a>
+                                </div>
+                                <p style="text-align: center; margin-top: 16px; font-size: 0.9rem; color: var(--clr-text-muted);">Contact Number: <strong style="color: var(--clr-text-dark);">9527252421</strong></p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            `;
+            navigateTo('product-details');
+        }
+
+        const fallbackEquipment = [
+            { id: 101, type: "Tractor", name: "John Deere 5050D", owner: "Ramesh Farmer", location: "North Region", price: 50.00, unit: "day", badge: "Available", badgeColor: "var(--clr-light-green)", img: "assets/tractor_img.png", desc: "50 HP tractor suitable for heavy plowing and transport.", availability: true },
+            { id: 102, type: "Harvester", name: "Mahindra Combine Harvester", owner: "Agri Rentals LLC", location: "South Region", price: 150.00, unit: "day", badge: "Rented Out", badgeColor: "red", img: "assets/harvester_img.png", desc: "High efficiency combine harvester for wheat and paddy.", availability: false },
+            { id: 103, type: "Tools", name: "Heavy Duty Rotavator", owner: "Suresh Patil", location: "West Region", price: 15.00, unit: "day", badge: "Available", badgeColor: "var(--clr-light-green)", img: "assets/rotavator_img.png", desc: "7 feet rotavator for fine seedbed preparation.", availability: true },
+            { id: 104, type: "Tools", name: "Pesticide Sprayer", owner: "Kisan Tools Co.", location: "East Region", price: 5.00, unit: "day", badge: "Available", badgeColor: "var(--clr-light-green)", img: "assets/sprayer_img.png", desc: "16-liter knapsack sprayer for efficient pesticide application.", availability: true },
+            { id: 105, type: "Tools", name: "Spring Loaded Cultivator", owner: "Ramesh Farmer", location: "North Region", price: 12.00, unit: "day", badge: "Available", badgeColor: "var(--clr-light-green)", img: "assets/cultivator_img.png", desc: "9-tine cultivator for preparing soil and removing weeds.", availability: true },
+            { id: 106, type: "Machine", name: "Seed Drill Planter", owner: "Agri Rentals LLC", location: "South Region", price: 20.00, unit: "day", badge: "Rented Out", badgeColor: "red", img: "assets/planter_img.png", desc: "Automatic seed drill for sowing wheat, soybean, and corn.", availability: false },
+            { id: 107, type: "Tractor", name: "Kubota Mini Tractor", owner: "Green Farms", location: "West Region", price: 35.00, unit: "day", badge: "Available", badgeColor: "var(--clr-light-green)", img: "https://placehold.co/400x300/143D32/FFFFFF?text=Mini+Tractor", desc: "Compact 21 HP tractor perfect for orchards and vineyards.", availability: true },
+            { id: 108, type: "Machine", name: "Paddy Thresher", owner: "Singh Equipment", location: "North Region", price: 40.00, unit: "day", badge: "Available", badgeColor: "var(--clr-light-green)", img: "https://placehold.co/400x300/143D32/FFFFFF?text=Thresher", desc: "High-capacity thresher for paddy and wheat.", availability: true },
+            { id: 109, type: "Tools", name: "Diesel Irrigation Pump", owner: "Water Works Ltd", location: "East Region", price: 25.00, unit: "day", badge: "Available", badgeColor: "var(--clr-light-green)", img: "https://placehold.co/400x300/143D32/FFFFFF?text=Pump", desc: "5 HP diesel water pump for field irrigation.", availability: true }
+        ];
+
+        function renderEquipmentMarketplace() {
+            const typeFilter = document.getElementById('filter-equipment-type').value;
+            const grid = document.getElementById('market-grid');
+            
+            let filtered = fallbackEquipment;
+            if (typeFilter !== "") filtered = filtered.filter(e => e.type === typeFilter);
+
+            grid.innerHTML = filtered.map(eq => {
+                let badgeHTML = `<span class="crop-badge" style="color: ${eq.availability ? 'var(--clr-dark-green)' : 'white'}; background: ${eq.availability ? 'var(--clr-light-green)' : 'red'}; border: none;">${eq.badge}</span>`;
+                
+                return `
+                <div class="crop-card" style="cursor: pointer;" onclick="openEquipmentDetails(${eq.id})">
+                    <div class="crop-img" style="height: 200px;">
+                        <img src="${eq.img}" alt="${eq.name}" onerror="this.src='https://placehold.co/400x300?text=Equipment'" style="object-fit: cover;">
+                        ${badgeHTML}
+                    </div>
+                    <div class="crop-info">
+                        <h3 style="margin-bottom: 4px;">${eq.name}</h3>
+                        <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 12px;"><i class="ph-fill ph-tag"></i> ${eq.type}</p>
+                        
+                        <div style="background: var(--clr-bg-light); padding: 12px; border-radius: var(--radius-md); margin-bottom: 12px;">
+                            <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 6px;">
+                                <div style="width: 32px; height: 32px; background: var(--clr-border); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                    <i class="ph-fill ph-user" style="color: var(--clr-text-muted);"></i>
+                                </div>
+                                <div>
+                                    <p style="font-size: 0.8rem; color: var(--clr-text-muted); line-height: 1;">Owner</p>
+                                    <p style="font-weight: 600; font-size: 0.9rem;">${eq.owner}</p>
+                                </div>
+                            </div>
+                            <p class="farm-name" style="margin-bottom: 0; font-size: 0.85rem;"><i class="ph-fill ph-map-pin"></i> ${eq.location}</p>
+                        </div>
+                        
+                        <div class="crop-price-row" style="margin-top: 12px; padding-top: 12px;">
+                            <span class="price">$${eq.price.toFixed(2)} <span>/ ${eq.unit}</span></span>
+                            <button class="btn-primary btn-small" ${!eq.availability ? 'disabled style="opacity: 0.5; cursor: not-allowed;"' : ''} onclick="event.stopPropagation(); alert('${eq.availability ? 'Booking request sent to owner!' : 'Currently not available.'}')">Book Now</button>
+                        </div>
+                    </div>
+                </div>`;
+            }).join('');
+            if (filtered.length === 0) grid.innerHTML = "<p>No equipment found matching filters.</p>";
+        }
+
+        function openEquipmentDetails(id) {
+            const eq = fallbackEquipment.find(e => e.id === id);
+            if(!eq) return;
+            const container = document.getElementById('product-details-container');
+            container.innerHTML = `
+                <div style="display: flex; gap: 40px; flex-wrap: wrap;">
+                    <div style="flex: 1; min-width: 300px; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); align-self: flex-start;">
+                        <img src="${eq.img}" alt="${eq.name}" onerror="this.src='https://placehold.co/600x400?text=Equipment'" style="width: 100%; height: auto; display: block; object-fit: cover;">
+                    </div>
+                    <div style="flex: 1.2; min-width: 320px; display: flex; flex-direction: column;">
+                        <button onclick="navigateTo('marketplace'); if(typeof switchMarketTab !== 'undefined') switchMarketTab('equipment');" class="btn-outline btn-small" style="align-self: flex-start; margin-bottom: 24px;"><i class="ph-bold ph-arrow-left"></i> Back to Market</button>
+                        
+                        <div style="background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 32px; border: 1px solid var(--clr-border);">
+                            <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; flex-wrap: wrap; gap: 12px;">
+                                <div>
+                                    <h2 style="font-size: 2.2rem; color: var(--clr-dark-green); margin-bottom: 8px; line-height: 1.2;">${eq.name}</h2>
+                                    <span class="crop-badge" style="position: static; display: inline-block; font-size: 0.9rem; background: ${eq.availability ? 'var(--clr-light-green)' : '#fee2e2'}; color: ${eq.availability ? 'var(--clr-dark-green)' : '#b91c1c'}; padding: 6px 12px; border-radius: var(--radius-md); font-weight: 600;">${eq.badge}</span>
+                                </div>
+                                <div style="text-align: right;">
+                                    <span style="font-size: 2.5rem; font-family: var(--font-heading); font-weight: 700; color: var(--clr-dark-green); line-height: 1;">$${eq.price.toFixed(2)}</span>
+                                    <span style="color: var(--clr-text-muted); display: block;">/ ${eq.unit}</span>
+                                </div>
+                            </div>
+                            
+                            <p style="font-size: 1.05rem; color: var(--clr-text-muted); margin-bottom: 16px;"><i class="ph-fill ph-tag" style="color: var(--clr-light-green);"></i> Category: ${eq.type}</p>
+                            <p style="font-size: 1.05rem; color: var(--clr-text-muted); line-height: 1.6; margin-bottom: 24px;">${eq.desc}</p>
+                            
+                            <div style="display: flex; align-items: center; gap: 16px; padding-bottom: 24px; border-bottom: 1px solid var(--clr-border); margin-bottom: 24px;">
+                                <div style="width: 50px; height: 50px; background: rgba(126, 217, 87, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                    <i class="ph-fill ph-user" style="font-size: 1.5rem; color: var(--clr-dark-green);"></i>
+                                </div>
+                                <div>
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 2px;">Owned by</p>
+                                    <p style="font-weight: 600; font-size: 1.1rem; color: var(--clr-text-dark);">${eq.owner}</p>
+                                </div>
+                                <div style="margin-left: auto; text-align: right;">
+                                    <p style="font-size: 0.85rem; color: var(--clr-text-muted); margin-bottom: 2px;">Location</p>
+                                    <p style="font-weight: 500; font-size: 0.95rem; color: var(--clr-text-dark);"><i class="ph-fill ph-map-pin" style="color: var(--clr-light-green);"></i> ${eq.location}</p>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-bottom: 32px;">
+                                <button class="btn-primary" ${!eq.availability ? 'disabled style="opacity: 0.5; cursor: not-allowed; width: 100%;"' : 'style="width: 100%;"'} onclick="if(${eq.availability}) { navigateTo('digital-booking'); } else { alert('Currently not available.'); }" style="padding: 16px; font-size: 1.1rem;"><i class="ph-bold ph-calendar-check"></i> Book Equipment</button>
+                            </div>
+                            
+                            <div style="background: var(--clr-bg-light); padding: 24px; border-radius: var(--radius-md); border: 1px dashed rgba(20, 61, 50, 0.2);">
+                                <h4 style="font-size: 1.05rem; color: var(--clr-dark-green); margin-bottom: 16px; display: flex; align-items: center; gap: 8px;"><i class="ph-bold ph-chats"></i> Direct Communication</h4>
+                                <div style="display: flex; gap: 16px; flex-wrap: wrap;">
+                                    <a href="mailto:contact@smartagrimarket.com" class="btn-outline" style="flex: 1; text-align: center; justify-content: center; min-width: 150px; border-color: var(--clr-border); color: var(--clr-text-dark); background: white;"><i class="ph-bold ph-envelope-simple" style="color: #ea4335;"></i> Send Email</a>
+                                    <a href="tel:9527252421" class="btn-primary" style="flex: 1; text-align: center; justify-content: center; min-width: 150px; background: #25D366; color: white;"><i class="ph-bold ph-phone"></i> Call Now</a>
+                                </div>
+                                <p style="text-align: center; margin-top: 16px; font-size: 0.9rem; color: var(--clr-text-muted);">Contact Number: <strong style="color: var(--clr-text-dark);">9527252421</strong></p>
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+            `;
+            navigateTo('product-details');
+        }
+
+        // WhatsApp Integration
+        function sendToWhatsApp() {
+            const name = document.getElementById('wa-name').value.trim();
+            const phone = document.getElementById('wa-phone').value.trim();
+            const message = document.getElementById('wa-message').value.trim();
+            
+            if (!name || !phone || !message) {
+                alert("Please fill all fields before sending.");
+                return;
+            }
+            
+            // Provide the phone number in international format without '+' or spaces
+            const adminPhone = "919876543210"; 
+            const whatsappMsg = `Hello Smart Agri Market,%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Message:* ${message}`;
+            
+            const whatsappUrl = `https://wa.me/${adminPhone}?text=${whatsappMsg}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
